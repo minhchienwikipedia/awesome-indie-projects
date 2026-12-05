@@ -47,6 +47,7 @@ This repository showcases a variety of indie projects across different categorie
 | Logo                                                                            | Name                                  | Description                    | Platform | Tech Stack           | Revenue (Optional) | Total Users | Released Date | Last Updated |
 | ------------------------------------------------------------------------------- | ------------------------------------- | ------------------------------ | -------- | -------------------- | ------------------ | ----------- | ------------- | ------------ |
 | <img src="https://snappeak.app/logo.svg" width="40" height="40"> | [Snappeak](http://snappeak.app/) | The software for selfbooth, photobooth studio | Web, Desktop   | Flutter, Firebase | N/A                | NA      | 8-11-2026    | NA   |
+| <img src="https://kite.new/apple-icon.png" width="40" height="40"> | [Kite](https://kite.new) | Design canvas where you and your AI agents (Claude, Cursor, Codex) edit the same file | Web, Mac, Windows | N/A | N/A | N/A | N/A | 1-12-2026 |
 
 [⬆️ Go to Top](#-categories)
 
