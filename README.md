@@ -63,6 +63,10 @@ This repository showcases a variety of indie projects across different categorie
 
 ## 💰 Finance & Crypto
 
+| Logo | Name | Description | Platform | Tech Stack | Revenue (Optional) | Total Users | Released Date | Last Updated |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| N/A | [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) | Free calculator for UK limited companies to estimate bridging loan costs, net proceeds and any repayment gap. | Web | N/A | N/A | N/A | N/A | N/A |
+
 [⬆️ Go to Top](#-categories)
 
 ## 🛒 E-commerce
