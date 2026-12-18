@@ -42,6 +42,7 @@ This repository showcases a variety of indie projects across different categorie
 
 | Logo                                                                           | Name                                 | Description          | Platform | Tech Stack           | Revenue (Optional) | Total Users | Released Date | Last Updated |
 | ------------------------------------------------------------------------------ | ------------------------------------ | -------------------- | -------- | -------------------- | ------------------ | ----------- | ------------- | ------------ |
+| <img src="https://fairvalid.com/brand/apple-touch-icon.png" width="40" height="40"> | [FairValid](https://fairvalid.com/) | Verify email addresses or CSV lists and find verified work emails with FairMatch; shared free monthly credits and paid additional usage | Web, API, MCP | N/A | N/A | N/A | N/A | 18-12-2026 |
 | — | [Calculation Hub](https://calculation-hub.com/) | 337 free calculators across 30 categories, with formulas and assumptions | Web | N/A | N/A | N/A | N/A | N/A |
 | <img src="https://beenalone.com/img/icons/logo192.png" width="40" height="40"> | [Been Alone](https://beenalone.com/) | A Dating application | Mobile   | React Native, Nestjs | N/A                | 700,000+    | 24-02-2021    | 20-02-2025   |
 
