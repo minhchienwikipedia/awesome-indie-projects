@@ -44,6 +44,7 @@ This repository showcases a variety of indie projects across different categorie
 | ------------------------------------------------------------------------------ | ------------------------------------ | -------------------- | -------- | -------------------- | ------------------ | ----------- | ------------- | ------------ |
 | — | [Calculation Hub](https://calculation-hub.com/) | 337 free calculators across 30 categories, with formulas and assumptions | Web | N/A | N/A | N/A | N/A | N/A |
 | <img src="https://beenalone.com/img/icons/logo192.png" width="40" height="40"> | [Been Alone](https://beenalone.com/) | A Dating application | Mobile   | React Native, Nestjs | N/A                | 700,000+    | 24-02-2021    | 20-02-2025   |
+| N/A | [Mondkalender 2027](https://sternzeichenrechner.de/mondkalender-2027) | Moon calendar for 2027 in German with every phase and eclipse, one printable A4 page per month | Web | Astro, TypeScript | N/A | N/A | N/A | N/A |
 
 [⬆️ Go to Top](#-categories)
 
