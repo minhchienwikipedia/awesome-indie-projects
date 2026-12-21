@@ -56,6 +56,7 @@ This repository showcases a variety of indie projects across different categorie
 | <img src="https://snappeak.app/logo.svg" width="40" height="40"> | [Snappeak](http://snappeak.app/) | The software for selfbooth, photobooth studio | Web, Desktop   | Flutter, Firebase | N/A                | NA      | 8-11-2026    | NA   |
 | <img src="https://kite.new/apple-icon.png" width="40" height="40"> | [Kite](https://kite.new) | Design canvas where you and your AI agents (Claude, Cursor, Codex) edit the same file | Web, Mac, Windows | N/A | N/A | N/A | N/A | 1-12-2026 |
 | — | [StagePeek](https://stagepeek.live/) | Interactive 2D seating charts & 3D concert stage-view simulator covering 201 global venues with 1x–10x camera zoom framing (free no-login tier) | Web | Native ESM, Three.js | N/A | N/A | 2026 | Nov 2026 |
+| <img src="https://kaomojicopy.org/android-chrome-512x512.png" width="40" height="40"> | [KaomojiCopy](https://kaomojicopy.org/) | Free, zero-cookie library of 1,054 kaomoji, 703 build-time verified Unicode symbols, 90 text dividers, 12 invisible blank characters, and a 7-slot Kaomoji Maker with local Composer Tray | Web | Astro 7, Cloudflare Workers | Free | N/A | Dec 2026 | Dec 2026 |
 
 [⬆️ Go to Top](#-categories)
 
