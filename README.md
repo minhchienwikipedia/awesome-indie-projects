@@ -92,6 +92,7 @@ This repository showcases a variety of indie projects across different categorie
 | Logo | Name | Description | Platform | Tech Stack | Revenue (Optional) | Total Users | Released Date | Last Updated |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | N/A | [RadarMakers](https://radarmakers.com) | Launch platform for indie makers where live products are ranked by votes, ratings and helpful comments | Web | N/A | N/A | N/A | N/A | N/A |
+| N/A | [yoio](https://github.com/bitchballout/yoio-bot) | Brazilian rule-based chatbot with no AI or language model; learns from conversation and builds its own replies | Android | Java | N/A | N/A | N/A | N/A |
 
 ---
 
