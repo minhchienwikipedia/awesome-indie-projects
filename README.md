@@ -47,6 +47,7 @@ This repository showcases a variety of indie projects across different categorie
 | — | [Qiayan Tools](https://tools.qiayanai.com/) | Browser utilities for protecting PDFs, converting CSV files to JSON and checking subtitle timing | Web | N/A | N/A | N/A | N/A | N/A |
 | <img src="https://beenalone.com/img/icons/logo192.png" width="40" height="40"> | [Been Alone](https://beenalone.com/) | A Dating application | Mobile   | React Native, Nestjs | N/A                | 700,000+    | 24-02-2021    | 20-02-2025   |
 | — | [RandomMovie](https://randommovie.app/) | Free, no-login movie and TV picker with 18-genre/9-decade/runtime/TMDB filters, in-page trailers, regional streaming badges, localStorage watchlist (up to 200 titles), group swipe rooms, curated lists, and a daily movie quiz | Web | Next.js, TypeScript | Free ($0) | N/A | N/A | 20-12-2026 |
+| — | [PageToMD](https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd) | Edge extension that converts the current web page to clean Markdown locally — no account, no upload; free tier plus one-time Pro | Microsoft Edge | JavaScript, Manifest V3 | N/A | N/A | N/A | 22-12-2026 |
 
 [⬆️ Go to Top](#-categories)
 
