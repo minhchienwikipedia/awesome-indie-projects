@@ -83,7 +83,7 @@ This repository showcases a variety of indie projects across different categorie
 | Logo | Name | Description | Platform | Tech Stack | Revenue (Optional) | Total Users | Released Date | Last Updated |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | N/A | [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) | Free calculator for UK limited companies to estimate bridging loan costs, net proceeds and any repayment gap. | Web | N/A | N/A | N/A | N/A | N/A |
-| — | [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | Free pricing, profit and invoice calculators for US service trades — floor price, suggested quote, profit per hour and break-even for 38 trades, no sign-up | Web | HTML, JavaScript | N/A | N/A | 18-12-2026 | 22-12-2026 |
+| — | [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) | Free pricing, profit and invoice calculators for US service trades — floor price, suggested quote, profit per hour and break-even for 40 trades, no sign-up | Web | HTML, JavaScript | N/A | N/A | 18-12-2026 | 22-12-2026 |
 
 [⬆️ Go to Top](#-categories)
 
