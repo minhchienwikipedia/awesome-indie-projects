@@ -75,6 +75,7 @@ This repository showcases a variety of indie projects across different categorie
 | — | [Spoilers Ahead](https://dlecentral.com/play/spoilers-ahead) | Free daily movie plot deduction quiz where random words from a famous plot unlock step by step across 6 tries + practice mode; plays in the browser, no sign-up | Web | HTML5, JavaScript | N/A | N/A | 18-12-2026 | 18-12-2026 |
 | — | [ClueGrid Spies](https://dlecentral.com/play/cluegrid-spies) | Free daily visual Spymaster clue puzzle: read a one-word clue to spot 2–3 matching visual cards on a 3×3 spy board while avoiding the hidden trap; plays in the browser, no sign-up | Web | HTML5, JavaScript | N/A | N/A | 18-12-2026 | 18-12-2026 |
 | — | [BackAsk Daily](https://dlecentral.com/play/backask-daily) | Free reverse daily trivia word puzzle: start from the answer and pick 2 missing words to rebuild the original question across 5 daily rounds; plays in the browser, no sign-up | Web | HTML5, JavaScript | N/A | N/A | 18-12-2026 | 18-12-2026 |
+| — | [PlayFind](https://findasmallgametoplay.com/) | Free curated collection of small browser games; pick a game and play it right away, with no download or sign-up, sorted by mood such as quick break, cozy, puzzle, mouse-only and touch | Web | N/A | N/A | N/A | N/A |
 
 [⬆️ Go to Top](#-categories)
 
