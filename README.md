@@ -59,6 +59,7 @@ This repository showcases a variety of indie projects across different categorie
 | <img src="https://kite.new/apple-icon.png" width="40" height="40"> | [Kite](https://kite.new) | Design canvas where you and your AI agents (Claude, Cursor, Codex) edit the same file | Web, Mac, Windows | N/A | N/A | N/A | N/A | 1-12-2026 |
 | — | [StagePeek](https://stagepeek.live/) | Interactive 2D seating charts & 3D concert stage-view simulator covering 201 global venues with 1x–10x camera zoom framing (free no-login tier) | Web | Native ESM, Three.js | N/A | N/A | 2026 | Nov 2026 |
 | <img src="https://anriku.com/favicon.svg" width="40" height="40"> | [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) | Open-source demo of volumetric clouds and lightning. Pause the sky and inspect the WGSL for each pass. Contains flashes. | Web | TypeScript, WebGPU, WGSL | N/A | N/A | 15-12-2026 | 22-12-2026 |
+| <img src="https://img.clippingaifree.com/s_2h256o480t4m5m/icon-512.4634f193ba.png" width="40" height="40"> | [aiclip](https://clippingaifree.com/) | Free browser-local long-video clipper (MP4/WebM/MOV to 9:16/1:1/16:9) using Web Audio RMS peaks & optional Canvas scene-cut detection + desktop FFmpeg commands; zero uploads, no signup | Web | Web Audio API, Canvas, FFmpeg | $0 (Free) | N/A | Dec 2026 | 25-12-2026 |
 
 [⬆️ Go to Top](#-categories)
 
