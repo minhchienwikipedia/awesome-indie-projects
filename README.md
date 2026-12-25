@@ -49,6 +49,7 @@ This repository showcases a variety of indie projects across different categorie
 | <img src="https://beenalone.com/img/icons/logo192.png" width="40" height="40"> | [Been Alone](https://beenalone.com/) | A Dating application | Mobile   | React Native, Nestjs | N/A                | 700,000+    | 24-02-2021    | 20-02-2025   |
 | — | [RandomMovie](https://randommovie.app/) | Free, no-login movie and TV picker with 18-genre/9-decade/runtime/TMDB filters, in-page trailers, regional streaming badges, localStorage watchlist (up to 200 titles), group swipe rooms, curated lists, and a daily movie quiz | Web | Next.js, TypeScript | Free ($0) | N/A | N/A | 20-12-2026 |
 | — | [Klakk](https://tryklakk.com/en/keyboard-sounds/) | Hear mechanical keyboard sounds as you type. Compare 14 sounds in the browser for free. Desktop apps sold separately after a three-day trial. | Windows, Mac | N/A | N/A | N/A | N/A | N/A |
+| — | [Pace Chart](https://pacechart.org/) | Free browser-based running pace calculator and printable race pace wristband generator for 5K, 10K, Half Marathon, Marathon, and treadmill splits, no signup | Web | Static Web | Free ($0) | N/A | 10-2026 | 12-2026 |
 
 [⬆️ Go to Top](#-categories)
 
