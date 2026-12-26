@@ -35,6 +35,7 @@ This repository showcases a variety of indie projects across different categorie
 | N/A | [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Open 15-language CC BY 4.0 health directory, 41 free browser-private clinical calculators, 5 SKILL.md agent skills, and zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) | Web, MCP, CLI | Cloudflare Workers, OpenAPI 3.1, MCP | Free ($0) | N/A | 14-12-2026 | 15-12-2026 |
 | <img src="https://www.spokesx.com/images/favicon/spokesx-favicon.png" width="40" height="40"> | [SpokesX](https://www.spokesx.com) | Paid AI spokesperson video and marketing workspace with brand profiles, reusable AIGC actors, upfront credit quotes, human approval gates, and 8 free no-login browser video planning tools (`/tools`) | Web | Next.js, TypeScript | N/A | N/A | 01-11-2026 | 17-12-2026 |
 | — | [Maestro](https://studio.acedata.cloud/maestro) | Metered video workspace for drafting a narrated product walkthrough from a brief and reference assets | Web | N/A | N/A | N/A | N/A | N/A |
+| — | [MartLLM](https://martllm.com) | Hosted API and MCP server that lets apps and AI agents generate images, video, music and speech from one key | Web, API, MCP | N/A | N/A | N/A | N/A | N/A |
 
 [⬆️ Go to Top](#-categories)
 
