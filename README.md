@@ -21,6 +21,10 @@ This repository showcases a variety of indie projects across different categorie
 
 ## 🛠 Developer Tools
 
+| Logo | Name | Description | Platform | Tech Stack | Revenue (Optional) | Total Users | Released Date | Last Updated |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| <img src="https://thamaraiselvans2005.github.io/prism/icons/prism-192.png" width="40" height="40" alt="Prism"> | [Prism](https://github.com/ThamaraiselvanS2005/prism) | Test translated layouts and compare JSON dictionaries for missing keys and variables | Web, CLI | JavaScript, Node.js, Playwright | N/A | N/A | N/A | 2026-12-27 |
+
 [⬆️ Go to Top](#-categories)
 
 ## 🤖 AI Tools
