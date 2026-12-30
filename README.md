@@ -76,6 +76,7 @@ This repository showcases a variety of indie projects across different categorie
 | — | [ClueGrid Spies](https://dlecentral.com/play/cluegrid-spies) | Free daily visual Spymaster clue puzzle: read a one-word clue to spot 2–3 matching visual cards on a 3×3 spy board while avoiding the hidden trap; plays in the browser, no sign-up | Web | HTML5, JavaScript | N/A | N/A | 18-12-2026 | 18-12-2026 |
 | — | [BackAsk Daily](https://dlecentral.com/play/backask-daily) | Free reverse daily trivia word puzzle: start from the answer and pick 2 missing words to rebuild the original question across 5 daily rounds; plays in the browser, no sign-up | Web | HTML5, JavaScript | N/A | N/A | 18-12-2026 | 18-12-2026 |
 | — | [PepeHost](https://pepehost.eu/en/) | Minecraft server hosting (Java and Bedrock) in Germany and Poland with a Pterodactyl panel and a 7-day free test server; paid plans, code PEPEHOST10 adds 10% to every top-up | Web | Pterodactyl, Docker | N/A | N/A | N/A | 22-12-2026 |
+| — | [Eat the Earth Guide](https://www.eattheearthguide.fyi/) | Independent English/Chinese game companion with a free 15-utensil calorie calculator and 20-flavor browser-local checklist. | Web | N/A | N/A | N/A | N/A | N/A |
 
 [⬆️ Go to Top](#-categories)
 
