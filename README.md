@@ -49,6 +49,7 @@ This repository showcases a variety of indie projects across different categorie
 | <img src="https://beenalone.com/img/icons/logo192.png" width="40" height="40"> | [Been Alone](https://beenalone.com/) | A Dating application | Mobile   | React Native, Nestjs | N/A                | 700,000+    | 24-02-2021    | 20-02-2025   |
 | — | [RandomMovie](https://randommovie.app/) | Free, no-login movie and TV picker with 18-genre/9-decade/runtime/TMDB filters, in-page trailers, regional streaming badges, localStorage watchlist (up to 200 titles), group swipe rooms, curated lists, and a daily movie quiz | Web | Next.js, TypeScript | Free ($0) | N/A | N/A | 20-12-2026 |
 | — | [Klakk](https://tryklakk.com/en/keyboard-sounds/) | Hear mechanical keyboard sounds as you type. Compare 14 sounds in the browser for free. Desktop apps sold separately after a three-day trial. | Windows, Mac | N/A | N/A | N/A | N/A | N/A |
+| — | [TrimGuard KDP](https://trimguard.deepfundai.com/) | Local browser-based Amazon KDP paperback PDF preflight and lossless vector Form XObject bleed, gutter, and Live Element Margin fixer with zero uploads (unlimited preflight and first 5 fixed pages free) | Web | Vanilla JS, pdf-lib, PDF.js | N/A | N/A | 19-12-2026 | 02-01-2027 |
 
 [⬆️ Go to Top](#-categories)
 
